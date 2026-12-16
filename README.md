@@ -17,7 +17,7 @@
 
 - **Prices** appear in four kinds of places. Search for `2,388`, `2,888` and `3,688` and change every one:
   the page title and description, the main headline, the price table, and the `PRICE` line in the script near the bottom.
-- **Phone number:** search for `98596637` and `9859 6637`.
+- **Phone number:** search for `89910018` and `8991 0018`.
 
 ## Tracking (Tag Manager and GA4)
 
