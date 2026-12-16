@@ -27,7 +27,7 @@ The page reports these events to both:
 
 | Event | When | Detail |
 |---|---|---|
-| `whatsapp_click` | any WhatsApp button | `placement`: hero, prices, form or bar |
+| `whatsapp_click` | any WhatsApp button | `placement`: hero, floor-plan, prices, form or bar |
 | `call_click` | any phone link | `placement`: header, faq or footer |
 | `video_play` | a video starts | `video`: which one |
 
